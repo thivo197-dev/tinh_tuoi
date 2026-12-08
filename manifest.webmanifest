@@ -1,0 +1,31 @@
+{
+  "name": "Tính Tháng Tuổi Trẻ Em",
+  "short_name": "Tháng Tuổi Bé",
+  "description": "Công cụ tính chính xác số tháng tuổi của trẻ em theo nguyên tắc tròn tháng, hoạt động hoàn toàn offline trên điện thoại.",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F4FAF8",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

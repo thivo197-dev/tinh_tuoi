@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0F766E">
+  <meta name="description" content="Công cụ tính chính xác số tháng tuổi của trẻ em theo nguyên tắc tròn tháng, hoạt động hoàn toàn offline và thân thiện với điện thoại.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Tháng Tuổi Bé">
+  <title>Tính Tháng Tuổi Trẻ Em</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" fill="none">
+            <rect width="64" height="64" rx="16" fill="#0F766E"/>
+            <rect x="12" y="15" width="40" height="36" rx="7" fill="#FFFFFF"/>
+            <path d="M19 15H45C48.866 15 52 18.134 52 22V25H12V22C12 18.134 15.134 15 19 15Z" fill="#F59E0B"/>
+            <rect x="21" y="10" width="4.5" height="9" rx="2.25" fill="#FFFBEB"/>
+            <rect x="38.5" y="10" width="4.5" height="9" rx="2.25" fill="#FFFBEB"/>
+            <circle cx="32" cy="38" r="9.5" fill="#CCFBF1"/>
+            <circle cx="28.5" cy="36.8" r="1.3" fill="#0F766E"/>
+            <circle cx="35.5" cy="36.8" r="1.3" fill="#0F766E"/>
+            <path d="M29.2 40.3Q32 42.8 34.8 40.3" stroke="#0F766E" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Tính Tháng Tuổi Bé</h1>
+          <p class="subtitle">Chuẩn tròn tháng · Dùng được Offline</p>
+        </div>
+      </div>
+
+      <div id="offlineBadge" class="status-pill" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="offlineBadgeText">Sẵn sàng Offline</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- Calculator Card -->
+      <section class="card calc-card" aria-label="Nhập thông tin ngày">
+        <form id="ageForm" novalidate>
+          <!-- Target Date -->
+          <div class="field-group">
+            <div class="field-header">
+              <label for="targetDateText" class="field-label">Ngày tính tuổi</label>
+              <button type="button" id="setTodayBtn" class="chip-btn" aria-label="Đặt ngày tính tuổi là hôm nay">
+                Hôm nay
+              </button>
+            </div>
+            <div class="date-input-wrap" id="targetDateWrap">
+              <input
+                type="text"
+                id="targetDateText"
+                class="date-text-input"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="dd/mm/yyyy"
+                maxlength="10"
+                aria-describedby="targetDateError"
+              >
+              <div class="picker-trigger" title="Chọn từ lịch">
+                <svg class="icon-cal" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <input
+                  type="date"
+                  id="targetDatePicker"
+                  class="native-date-overlay"
+                  aria-label="Chọn ngày tính tuổi từ lịch"
+                  min="1900-01-01"
+                  max="2200-12-31"
+                >
+              </div>
+            </div>
+            <p id="targetDateError" class="field-error" hidden></p>
+          </div>
+
+          <!-- Birth Date -->
+          <div class="field-group">
+            <div class="field-header">
+              <label for="birthDateText" class="field-label">Ngày sinh của bé</label>
+              <button type="button" id="clearBirthBtn" class="chip-btn chip-btn--subtle" hidden aria-label="Xoá ngày sinh">
+                Xoá nhanh
+              </button>
+            </div>
+            <div class="date-input-wrap" id="birthDateWrap">
+              <input
+                type="text"
+                id="birthDateText"
+                class="date-text-input"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="dd/mm/yyyy"
+                maxlength="10"
+                aria-describedby="birthDateHint birthDateError"
+              >
+              <div class="picker-trigger" title="Chọn từ lịch">
+                <svg class="icon-cal" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <input
+                  type="date"
+                  id="birthDatePicker"
+                  class="native-date-overlay"
+                  aria-label="Chọn ngày sinh từ lịch"
+                  min="1900-01-01"
+                  max="2200-12-31"
+                >
+              </div>
+            </div>
+            <p id="birthDateHint" class="field-hint">Nhập liền 8 số (vd: 02012026) hoặc chạm biểu tượng lịch</p>
+            <p id="birthDateError" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="calcBtn" class="primary-btn">
+              Tính tháng tuổi
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Result Card -->
+      <section id="resultSection" class="card result-card" aria-live="polite" aria-label="Kết quả tính tháng tuổi">
+        <!-- Empty state -->
+        <div id="resultEmpty" class="result-empty">
+          <div class="empty-illustration" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+              <circle cx="24" cy="24" r="22" fill="#CCFBF1"/>
+              <path d="M16 25C16 20.5817 19.5817 17 24 17C28.4183 17 32 20.5817 32 25" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="20" cy="23" r="1.5" fill="#0F766E"/>
+              <circle cx="28" cy="23" r="1.5" fill="#0F766E"/>
+              <path d="M20.5 29C22 30.8 26 30.8 27.5 29" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="empty-title">Nhập ngày sinh của bé để xem kết quả</p>
+          <p class="empty-desc">Hoặc chạm nhanh ví dụ minh hoạ bên dưới:</p>
+          <div class="example-chips">
+            <button type="button" class="example-chip" data-birth="02/01/2026" data-target="02/02/2026">
+              02/01 → 02/02/2026
+            </button>
+            <button type="button" class="example-chip" data-birth="02/01/2026" data-target="01/03/2026">
+              02/01 → 01/03/2026
+            </button>
+            <button type="button" class="example-chip" data-birth="02/01/2026" data-target="02/03/2026">
+              02/01 → 02/03/2026
+            </button>
+          </div>
+        </div>
+
+        <!-- Error state -->
+        <div id="resultError" class="result-alert" hidden role="alert">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span id="resultErrorText">Ngày sinh không thể sau ngày tính tuổi.</span>
+        </div>
+
+        <!-- Valid result state -->
+        <div id="resultContent" class="result-content" hidden>
+          <div class="result-top-row">
+            <span class="result-kicker">Số tháng tuổi của bé</span>
+            <span id="resultDateRange" class="date-range-pill"></span>
+          </div>
+
+          <div class="hero-age">
+            <span id="heroMonths" class="hero-number">0</span>
+            <span class="hero-unit">tháng tuổi</span>
+          </div>
+
+          <div id="heroBadges" class="hero-badges"></div>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-label">Chi tiết</span>
+              <strong id="statExact" class="stat-value">0 tháng 0 ngày</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Tổng số ngày</span>
+              <strong id="statTotalDays" class="stat-value">0 ngày</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Theo tuần</span>
+              <strong id="statWeeks" class="stat-value">0 tuần</strong>
+            </div>
+          </div>
+
+          <div class="progress-block">
+            <div class="progress-meta">
+              <span id="progressLabel">Mốc tiếp theo</span>
+              <strong id="progressCountdown"></strong>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+              <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <p id="nextMilestoneNote" class="milestone-note"></p>
+          </div>
+
+          <!-- Save Baby Inline Bar -->
+          <div class="save-bar">
+            <button type="button" id="toggleSaveFormBtn" class="secondary-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Lưu ngày sinh bé để xem lại nhanh
+            </button>
+            <div id="saveInlineForm" class="save-inline-form" hidden>
+              <input
+                type="text"
+                id="babyNameInput"
+                class="save-name-input"
+                placeholder="Tên gọi của bé (vd: Bé Bông)"
+                maxlength="40"
+              >
+              <button type="button" id="confirmSaveBtn" class="save-confirm-btn">Lưu</button>
+              <button type="button" id="cancelSaveBtn" class="save-cancel-btn" aria-label="Huỷ">✕</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Saved Babies / Quick Profiles -->
+      <section id="savedSection" class="card saved-card" hidden aria-label="Danh sách bé đã lưu">
+        <div class="section-head">
+          <h2>Danh sách bé đã lưu</h2>
+          <button type="button" id="clearSavedBtn" class="text-danger-btn">Xoá tất cả</button>
+        </div>
+        <ul id="savedList" class="saved-list"></ul>
+      </section>
+
+      <!-- PWA Install Banner (shown only if browser supports install prompt) -->
+      <div id="installBanner" class="install-banner" hidden>
+        <div class="install-banner-text">
+          <strong>Cài lên màn hình chính</strong>
+          <span>Mở nhanh không cần trình duyệt, dùng 100% khi không có mạng.</span>
+        </div>
+        <button type="button" id="installBtn" class="install-btn">Cài đặt</button>
+      </div>
+
+      <!-- Rules & Offline Help -->
+      <section class="info-stack" aria-label="Hướng dẫn và nguyên tắc">
+        <details class="card info-card">
+          <summary class="info-summary">
+            <span>Nguyên tắc tính tháng tuổi</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="info-body">
+            <p>
+              Trẻ chỉ được tính <strong>tròn tháng tuổi</strong> khi đến đúng ngày sinh đó của tháng sau, các tháng sau hoặc năm sau. Nếu chưa đến ngày đó thì chưa cộng thêm tháng.
+            </p>
+            <ul class="rule-list">
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>01/02/2026</strong>: <strong>0 tháng tuổi</strong> (chưa đến ngày 02).</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>02/02/2026</strong>: <strong>1 tháng tuổi</strong>.</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>01/03/2026</strong>: vẫn là <strong>1 tháng tuổi</strong>.</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>02/03/2026</strong>: tròn <strong>2 tháng tuổi</strong>.</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>02/01/2027</strong>: tròn <strong>12 tháng tuổi</strong> (1 tuổi).</li>
+            </ul>
+            <p class="rule-note">
+              <em>Lưu ý ngày cuối tháng:</em> Nếu bé sinh vào ngày 29, 30 hoặc 31 mà tháng tính tuổi có ít ngày hơn (ví dụ tháng 2 chỉ có 28 ngày), bé sẽ tròn tháng đó vào ngày 01 của tháng kế tiếp.
+            </p>
+          </div>
+        </details>
+
+        <details class="card info-card">
+          <summary class="info-summary">
+            <span>Cách dùng Offline trên điện thoại</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="info-body">
+            <p>Trang web lưu dữ liệu ngay trên máy của bạn và không cần kết nối Internet sau lần mở đầu tiên:</p>
+            <ul class="rule-list">
+              <li><strong>iPhone / iPad (Safari):</strong> Chạm biểu tượng <em>Chia sẻ</em> ở thanh dưới → chọn <strong>Thêm vào MH chính</strong>.</li>
+              <li><strong>Android (Chrome):</strong> Chạm biểu tượng <em>⋮</em> góc trên phải → chọn <strong>Cài đặt ứng dụng</strong> hoặc <strong>Thêm vào màn hình chính</strong>.</li>
+              <li><strong>Dùng trực tiếp không cần mạng:</strong> Có thể mở thẳng tệp <code>offline-standalone.html</code> trên điện thoại hoặc máy tính.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      Dữ liệu lưu cục bộ trên thiết bị · Không gửi thông tin ra ngoài
+    </footer>
+  </div>
+
+  <script src="./age-calc.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>

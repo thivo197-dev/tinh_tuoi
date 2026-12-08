@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F0FDFA"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <!-- Subtle decorative circles -->
+  <circle cx="420" cy="96" r="72" fill="#FFFFFF" fill-opacity="0.08"/>
+  <circle cx="88" cy="430" r="90" fill="#FFFFFF" fill-opacity="0.06"/>
+  <!-- Calendar card -->
+  <rect x="92" y="114" width="328" height="300" rx="44" fill="url(#card)"/>
+  <!-- Calendar top bar -->
+  <path d="M136 114 H376 A44 44 0 0 1 420 158 V192 H92 V158 A44 44 0 0 1 136 114 Z" fill="#F59E0B"/>
+  <!-- Calendar rings -->
+  <rect x="164" y="84" width="28" height="62" rx="14" fill="#FFFBEB"/>
+  <rect x="320" y="84" width="28" height="62" rx="14" fill="#FFFBEB"/>
+  <!-- Friendly baby face inside calendar -->
+  <circle cx="256" cy="298" r="78" fill="#CCFBF1"/>
+  <!-- Baby hair curl -->
+  <path d="M256 220 C244 202, 274 198, 268 220" fill="none" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <circle cx="228" cy="288" r="9.5" fill="#0F766E"/>
+  <circle cx="284" cy="288" r="9.5" fill="#0F766E"/>
+  <!-- Rosy cheeks -->
+  <circle cx="206" cy="308" r="11" fill="#FB7185" fill-opacity="0.45"/>
+  <circle cx="306" cy="308" r="11" fill="#FB7185" fill-opacity="0.45"/>
+  <!-- Happy smile -->
+  <path d="M234 316 Q256 338 278 316" fill="none" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+</svg>

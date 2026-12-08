@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0F766E">
+  <meta name="description" content="Công cụ tính chính xác số tháng tuổi của trẻ em theo nguyên tắc tròn tháng, hoạt động hoàn toàn offline và thân thiện với điện thoại.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Tháng Tuổi Bé">
+  <title>Tính Tháng Tuổi Trẻ Em</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMwRDk0ODgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMEY3NjZFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJjYXJkIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjRjBGREZBIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExNiIgZmlsbD0idXJsKCNiZykiLz4KICA8IS0tIFN1YnRsZSBkZWNvcmF0aXZlIGNpcmNsZXMgLS0+CiAgPGNpcmNsZSBjeD0iNDIwIiBjeT0iOTYiIHI9IjcyIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuMDgiLz4KICA8Y2lyY2xlIGN4PSI4OCIgY3k9IjQzMCIgcj0iOTAiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC4wNiIvPgogIDwhLS0gQ2FsZW5kYXIgY2FyZCAtLT4KICA8cmVjdCB4PSI5MiIgeT0iMTE0IiB3aWR0aD0iMzI4IiBoZWlnaHQ9IjMwMCIgcng9IjQ0IiBmaWxsPSJ1cmwoI2NhcmQpIi8+CiAgPCEtLSBDYWxlbmRhciB0b3AgYmFyIC0tPgogIDxwYXRoIGQ9Ik0xMzYgMTE0IEgzNzYgQTQ0IDQ0IDAgMCAxIDQyMCAxNTggVjE5MiBIOTIgVjE1OCBBNDQgNDQgMCAwIDEgMTM2IDExNCBaIiBmaWxsPSIjRjU5RTBCIi8+CiAgPCEtLSBDYWxlbmRhciByaW5ncyAtLT4KICA8cmVjdCB4PSIxNjQiIHk9Ijg0IiB3aWR0aD0iMjgiIGhlaWdodD0iNjIiIHJ4PSIxNCIgZmlsbD0iI0ZGRkJFQiIvPgogIDxyZWN0IHg9IjMyMCIgeT0iODQiIHdpZHRoPSIyOCIgaGVpZ2h0PSI2MiIgcng9IjE0IiBmaWxsPSIjRkZGQkVCIi8+CiAgPCEtLSBGcmllbmRseSBiYWJ5IGZhY2UgaW5zaWRlIGNhbGVuZGFyIC0tPgogIDxjaXJjbGUgY3g9IjI1NiIgY3k9IjI5OCIgcj0iNzgiIGZpbGw9IiNDQ0ZCRjEiLz4KICA8IS0tIEJhYnkgaGFpciBjdXJsIC0tPgogIDxwYXRoIGQ9Ik0yNTYgMjIwIEMyNDQgMjAyLCAyNzQgMTk4LCAyNjggMjIwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwRjc2NkUiIHN0cm9rZS13aWR0aD0iMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwhLS0gRXllcyAtLT4KICA8Y2lyY2xlIGN4PSIyMjgiIGN5PSIyODgiIHI9IjkuNSIgZmlsbD0iIzBGNzY2RSIvPgogIDxjaXJjbGUgY3g9IjI4NCIgY3k9IjI4OCIgcj0iOS41IiBmaWxsPSIjMEY3NjZFIi8+CiAgPCEtLSBSb3N5IGNoZWVrcyAtLT4KICA8Y2lyY2xlIGN4PSIyMDYiIGN5PSIzMDgiIHI9IjExIiBmaWxsPSIjRkI3MTg1IiBmaWxsLW9wYWNpdHk9IjAuNDUiLz4KICA8Y2lyY2xlIGN4PSIzMDYiIGN5PSIzMDgiIHI9IjExIiBmaWxsPSIjRkI3MTg1IiBmaWxsLW9wYWNpdHk9IjAuNDUiLz4KICA8IS0tIEhhcHB5IHNtaWxlIC0tPgogIDxwYXRoIGQ9Ik0yMzQgMzE2IFEyNTYgMzM4IDI3OCAzMTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzBGNzY2RSIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+Cjwvc3ZnPgo=">
+  <style>
+:root {
+  --bg: #f3faf8;
+  --bg-accent: #e6f6f2;
+  --surface: #ffffff;
+  --surface-soft: #f8fcfb;
+  --border: #d7eae5;
+  --border-strong: #9fd3c8;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-light: #64748b;
+  --primary: #0f766e;
+  --primary-hover: #0d655e;
+  --primary-soft: #ccfbf1;
+  --primary-softer: #f0fdfa;
+  --amber-bg: #fef3c7;
+  --amber-text: #b45309;
+  --amber-border: #fde68a;
+  --danger: #dc2626;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px -8px rgba(15, 118, 110, 0.14), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-sans);
+  color: var(--text);
+  background:
+    radial-gradient(circle at top right, rgba(13, 148, 136, 0.09), transparent 48%),
+    radial-gradient(circle at bottom left, rgba(245, 158, 11, 0.06), transparent 44%),
+    var(--bg);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+button,
+input {
+  font-family: inherit;
+  touch-action: manipulation;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.app-shell {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 16px 16px 32px;
+}
+
+/* Header */
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.brand-icon {
+  flex-shrink: 0;
+  display: flex;
+  filter: drop-shadow(0 3px 8px rgba(15, 118, 110, 0.2));
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--text);
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.status-pill {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--primary);
+  box-shadow: var(--shadow-sm);
+  white-space: nowrap;
+}
+
+.status-pill.is-offline {
+  background: var(--amber-bg);
+  border-color: var(--amber-border);
+  color: var(--amber-text);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+.status-pill.is-offline .status-dot {
+  background: #d97706;
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.2);
+}
+
+/* Main Stack */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* Card */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.calc-card {
+  padding: 18px 16px;
+}
+
+/* Form Fields */
+.field-group + .field-group {
+  margin-top: 16px;
+}
+
+.field-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 7px;
+  gap: 8px;
+}
+
+.field-label {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.chip-btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--primary-softer);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.chip-btn:active {
+  transform: scale(0.96);
+}
+
+.chip-btn--subtle {
+  border-color: var(--border);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+}
+
+.chip-btn.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+/* Dual-mode date input */
+.date-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 54px;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  overflow: hidden;
+}
+
+.date-input-wrap:focus-within {
+  background: #ffffff;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3.5px rgba(15, 118, 110, 0.15);
+}
+
+.date-input-wrap.is-invalid {
+  border-color: var(--danger);
+  background: var(--danger-bg);
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+.date-text-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  background: transparent;
+  padding: 0 8px 0 16px;
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+  outline: none;
+}
+
+.date-text-input::placeholder {
+  color: #94a3b8;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.picker-trigger {
+  position: relative;
+  width: 52px;
+  height: 100%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary);
+  border-left: 1px solid var(--border);
+  background: rgba(15, 118, 110, 0.04);
+  cursor: pointer;
+}
+
+.picker-trigger:active {
+  background: rgba(15, 118, 110, 0.12);
+}
+
+/* Native date input transparently overlaid over the calendar button so mobile OS picker always opens */
+.native-date-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+  border: none;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+}
+
+.native-date-overlay::-webkit-calendar-picker-indicator {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+.field-hint {
+  margin: 6px 0 0;
+  font-size: 0.78rem;
+  color: var(--text-light);
+}
+
+.field-error {
+  margin: 6px 0 0;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--danger);
+}
+
+.form-actions {
+  margin-top: 18px;
+}
+
+.primary-btn {
+  width: 100%;
+  height: 52px;
+  border: none;
+  border-radius: var(--radius-md);
+  background: linear-gradient(180deg, #0d9488 0%, #0f766e 100%);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  box-shadow: 0 6px 16px -4px rgba(15, 118, 110, 0.45);
+  transition: transform 0.1s ease, filter 0.15s ease;
+}
+
+.primary-btn:hover {
+  filter: brightness(1.03);
+}
+
+.primary-btn:active {
+  transform: scale(0.985);
+}
+
+/* Result Card */
+.result-card {
+  padding: 20px 16px;
+  transition: border-color 0.2s ease;
+}
+
+.result-card.has-result {
+  border-color: var(--border-strong);
+  background: linear-gradient(180deg, #ffffff 0%, #f7fdfb 100%);
+}
+
+.result-empty {
+  text-align: center;
+  padding: 8px 4px;
+}
+
+.empty-illustration {
+  display: inline-flex;
+  margin-bottom: 8px;
+}
+
+.empty-title {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.empty-desc {
+  margin: 4px 0 12px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.example-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.example-chip {
+  border: 1px solid var(--border);
+  background: var(--surface-soft);
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 7px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.example-chip:hover {
+  background: var(--primary-softer);
+  border-color: var(--border-strong);
+}
+
+.example-chip:active {
+  transform: scale(0.96);
+}
+
+/* Error banner */
+.result-alert {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  background: var(--danger-bg);
+  border: 1px solid var(--danger-border);
+  color: var(--danger);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.result-alert svg {
+  flex-shrink: 0;
+}
+
+/* Valid result */
+.result-content {
+  animation: fadeUp 0.2s ease-out;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.result-kicker {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+}
+
+.date-range-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-accent);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-age {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 12px 10px;
+  text-align: center;
+}
+
+.hero-number {
+  font-size: clamp(3.4rem, 15vw, 4.4rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-unit {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.badge-pill--teal {
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.badge-pill--amber {
+  background: var(--amber-bg);
+  color: var(--amber-text);
+  border: 1px solid var(--amber-border);
+}
+
+/* Stats Grid */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.stat-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-bottom: 3px;
+}
+
+.stat-value {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Progress to next month */
+.progress-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+.progress-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.82rem;
+  margin-bottom: 8px;
+}
+
+.progress-meta span {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.progress-meta strong {
+  color: var(--primary);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.progress-track {
+  height: 9px;
+  border-radius: 999px;
+  background: var(--bg-accent);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #14b8a6 0%, #0f766e 100%);
+  transition: width 0.3s ease;
+}
+
+.milestone-note {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Save bar */
+.save-bar {
+  margin-top: 14px;
+}
+
+.secondary-btn {
+  width: 100%;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1.5px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--primary-softer);
+  color: var(--primary);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 8px 12px;
+  transition: background-color 0.15s ease;
+}
+
+.secondary-btn:active {
+  background: var(--primary-soft);
+}
+
+.save-inline-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.save-name-input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0 12px;
+  font-size: 1rem;
+  color: var(--text);
+  background: #ffffff;
+  outline: none;
+}
+
+.save-name-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.save-confirm-btn {
+  height: 46px;
+  padding: 0 16px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.save-cancel-btn {
+  width: 44px;
+  height: 46px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--surface-soft);
+  color: var(--text-muted);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Saved Babies List */
+.saved-card {
+  padding: 16px;
+}
+
+.section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.section-head h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.text-danger-btn {
+  border: none;
+  background: transparent;
+  color: var(--danger);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.saved-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.saved-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 4px 6px 4px 4px;
+}
+
+.saved-item-btn {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border: none;
+  background: transparent;
+  padding: 8px 10px;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.saved-item-btn:active {
+  background: var(--bg-accent);
+}
+
+.saved-item-meta {
+  min-width: 0;
+}
+
+.saved-item-name {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.saved-item-dob {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.saved-item-age {
+  flex-shrink: 0;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.saved-item-del {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-light);
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.saved-item-del:hover {
+  background: var(--danger-bg);
+  color: var(--danger);
+}
+
+/* Install Banner */
+.install-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #0f766e 0%, #115e59 100%);
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+}
+
+.install-banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.82rem;
+}
+
+.install-banner-text strong {
+  font-size: 0.92rem;
+}
+
+.install-banner-text span {
+  opacity: 0.9;
+}
+
+.install-btn {
+  flex-shrink: 0;
+  height: 40px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: #ffffff;
+  color: var(--primary);
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+/* Info Accordion */
+.info-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-card {
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.info-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 16px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+}
+
+.info-summary::-webkit-details-marker {
+  display: none;
+}
+
+.chevron {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: transform 0.2s ease;
+}
+
+.info-card[open] .chevron {
+  transform: rotate(180deg);
+}
+
+.info-body {
+  padding: 0 16px 16px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
+
+.info-body p {
+  margin: 12px 0 8px;
+}
+
+.rule-list {
+  margin: 6px 0 10px;
+  padding-left: 18px;
+}
+
+.rule-list li {
+  margin-bottom: 5px;
+}
+
+.rule-note {
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+  font-size: 0.81rem;
+  margin-top: 10px !important;
+}
+
+.info-body code {
+  font-size: 0.82rem;
+  background: var(--bg-accent);
+  color: var(--primary);
+  padding: 1px 5px;
+  border-radius: 5px;
+}
+
+/* Footer */
+.app-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--text-light);
+}
+
+/* Small screens (iPhone SE / 320-360px) */
+@media (max-width: 374px) {
+  .app-shell {
+    padding: 12px 12px 24px;
+  }
+
+  .app-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    text-align: left;
+  }
+
+  .stat-label {
+    margin-bottom: 0;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" fill="none">
+            <rect width="64" height="64" rx="16" fill="#0F766E"/>
+            <rect x="12" y="15" width="40" height="36" rx="7" fill="#FFFFFF"/>
+            <path d="M19 15H45C48.866 15 52 18.134 52 22V25H12V22C12 18.134 15.134 15 19 15Z" fill="#F59E0B"/>
+            <rect x="21" y="10" width="4.5" height="9" rx="2.25" fill="#FFFBEB"/>
+            <rect x="38.5" y="10" width="4.5" height="9" rx="2.25" fill="#FFFBEB"/>
+            <circle cx="32" cy="38" r="9.5" fill="#CCFBF1"/>
+            <circle cx="28.5" cy="36.8" r="1.3" fill="#0F766E"/>
+            <circle cx="35.5" cy="36.8" r="1.3" fill="#0F766E"/>
+            <path d="M29.2 40.3Q32 42.8 34.8 40.3" stroke="#0F766E" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>Tính Tháng Tuổi Bé</h1>
+          <p class="subtitle">Chuẩn tròn tháng · Dùng được Offline</p>
+        </div>
+      </div>
+
+      <div id="offlineBadge" class="status-pill" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="offlineBadgeText">Sẵn sàng Offline</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <!-- Calculator Card -->
+      <section class="card calc-card" aria-label="Nhập thông tin ngày">
+        <form id="ageForm" novalidate>
+          <!-- Target Date -->
+          <div class="field-group">
+            <div class="field-header">
+              <label for="targetDateText" class="field-label">Ngày tính tuổi</label>
+              <button type="button" id="setTodayBtn" class="chip-btn" aria-label="Đặt ngày tính tuổi là hôm nay">
+                Hôm nay
+              </button>
+            </div>
+            <div class="date-input-wrap" id="targetDateWrap">
+              <input
+                type="text"
+                id="targetDateText"
+                class="date-text-input"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="dd/mm/yyyy"
+                maxlength="10"
+                aria-describedby="targetDateError"
+              >
+              <div class="picker-trigger" title="Chọn từ lịch">
+                <svg class="icon-cal" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <input
+                  type="date"
+                  id="targetDatePicker"
+                  class="native-date-overlay"
+                  aria-label="Chọn ngày tính tuổi từ lịch"
+                  min="1900-01-01"
+                  max="2200-12-31"
+                >
+              </div>
+            </div>
+            <p id="targetDateError" class="field-error" hidden></p>
+          </div>
+
+          <!-- Birth Date -->
+          <div class="field-group">
+            <div class="field-header">
+              <label for="birthDateText" class="field-label">Ngày sinh của bé</label>
+              <button type="button" id="clearBirthBtn" class="chip-btn chip-btn--subtle" hidden aria-label="Xoá ngày sinh">
+                Xoá nhanh
+              </button>
+            </div>
+            <div class="date-input-wrap" id="birthDateWrap">
+              <input
+                type="text"
+                id="birthDateText"
+                class="date-text-input"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="dd/mm/yyyy"
+                maxlength="10"
+                aria-describedby="birthDateHint birthDateError"
+              >
+              <div class="picker-trigger" title="Chọn từ lịch">
+                <svg class="icon-cal" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="3"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <input
+                  type="date"
+                  id="birthDatePicker"
+                  class="native-date-overlay"
+                  aria-label="Chọn ngày sinh từ lịch"
+                  min="1900-01-01"
+                  max="2200-12-31"
+                >
+              </div>
+            </div>
+            <p id="birthDateHint" class="field-hint">Nhập liền 8 số (vd: 02012026) hoặc chạm biểu tượng lịch</p>
+            <p id="birthDateError" class="field-error" hidden></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="calcBtn" class="primary-btn">
+              Tính tháng tuổi
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Result Card -->
+      <section id="resultSection" class="card result-card" aria-live="polite" aria-label="Kết quả tính tháng tuổi">
+        <!-- Empty state -->
+        <div id="resultEmpty" class="result-empty">
+          <div class="empty-illustration" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+              <circle cx="24" cy="24" r="22" fill="#CCFBF1"/>
+              <path d="M16 25C16 20.5817 19.5817 17 24 17C28.4183 17 32 20.5817 32 25" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="20" cy="23" r="1.5" fill="#0F766E"/>
+              <circle cx="28" cy="23" r="1.5" fill="#0F766E"/>
+              <path d="M20.5 29C22 30.8 26 30.8 27.5 29" stroke="#0F766E" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="empty-title">Nhập ngày sinh của bé để xem kết quả</p>
+          <p class="empty-desc">Hoặc chạm nhanh ví dụ minh hoạ bên dưới:</p>
+          <div class="example-chips">
+            <button type="button" class="example-chip" data-birth="02/01/2026" data-target="02/02/2026">
+              02/01 → 02/02/2026
+            </button>
+            <button type="button" class="example-chip" data-birth="02/01/2026" data-target="01/03/2026">
+              02/01 → 01/03/2026
+            </button>
+            <button type="button" class="example-chip" data-birth="02/01/2026" data-target="02/03/2026">
+              02/01 → 02/03/2026
+            </button>
+          </div>
+        </div>
+
+        <!-- Error state -->
+        <div id="resultError" class="result-alert" hidden role="alert">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span id="resultErrorText">Ngày sinh không thể sau ngày tính tuổi.</span>
+        </div>
+
+        <!-- Valid result state -->
+        <div id="resultContent" class="result-content" hidden>
+          <div class="result-top-row">
+            <span class="result-kicker">Số tháng tuổi của bé</span>
+            <span id="resultDateRange" class="date-range-pill"></span>
+          </div>
+
+          <div class="hero-age">
+            <span id="heroMonths" class="hero-number">0</span>
+            <span class="hero-unit">tháng tuổi</span>
+          </div>
+
+          <div id="heroBadges" class="hero-badges"></div>
+
+          <div class="stats-grid">
+            <div class="stat-box">
+              <span class="stat-label">Chi tiết</span>
+              <strong id="statExact" class="stat-value">0 tháng 0 ngày</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Tổng số ngày</span>
+              <strong id="statTotalDays" class="stat-value">0 ngày</strong>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">Theo tuần</span>
+              <strong id="statWeeks" class="stat-value">0 tuần</strong>
+            </div>
+          </div>
+
+          <div class="progress-block">
+            <div class="progress-meta">
+              <span id="progressLabel">Mốc tiếp theo</span>
+              <strong id="progressCountdown"></strong>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+              <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <p id="nextMilestoneNote" class="milestone-note"></p>
+          </div>
+
+          <!-- Save Baby Inline Bar -->
+          <div class="save-bar">
+            <button type="button" id="toggleSaveFormBtn" class="secondary-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+              </svg>
+              Lưu ngày sinh bé để xem lại nhanh
+            </button>
+            <div id="saveInlineForm" class="save-inline-form" hidden>
+              <input
+                type="text"
+                id="babyNameInput"
+                class="save-name-input"
+                placeholder="Tên gọi của bé (vd: Bé Bông)"
+                maxlength="40"
+              >
+              <button type="button" id="confirmSaveBtn" class="save-confirm-btn">Lưu</button>
+              <button type="button" id="cancelSaveBtn" class="save-cancel-btn" aria-label="Huỷ">✕</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Saved Babies / Quick Profiles -->
+      <section id="savedSection" class="card saved-card" hidden aria-label="Danh sách bé đã lưu">
+        <div class="section-head">
+          <h2>Danh sách bé đã lưu</h2>
+          <button type="button" id="clearSavedBtn" class="text-danger-btn">Xoá tất cả</button>
+        </div>
+        <ul id="savedList" class="saved-list"></ul>
+      </section>
+
+      <!-- PWA Install Banner (shown only if browser supports install prompt) -->
+      <div id="installBanner" class="install-banner" hidden>
+        <div class="install-banner-text">
+          <strong>Cài lên màn hình chính</strong>
+          <span>Mở nhanh không cần trình duyệt, dùng 100% khi không có mạng.</span>
+        </div>
+        <button type="button" id="installBtn" class="install-btn">Cài đặt</button>
+      </div>
+
+      <!-- Rules & Offline Help -->
+      <section class="info-stack" aria-label="Hướng dẫn và nguyên tắc">
+        <details class="card info-card">
+          <summary class="info-summary">
+            <span>Nguyên tắc tính tháng tuổi</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="info-body">
+            <p>
+              Trẻ chỉ được tính <strong>tròn tháng tuổi</strong> khi đến đúng ngày sinh đó của tháng sau, các tháng sau hoặc năm sau. Nếu chưa đến ngày đó thì chưa cộng thêm tháng.
+            </p>
+            <ul class="rule-list">
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>01/02/2026</strong>: <strong>0 tháng tuổi</strong> (chưa đến ngày 02).</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>02/02/2026</strong>: <strong>1 tháng tuổi</strong>.</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>01/03/2026</strong>: vẫn là <strong>1 tháng tuổi</strong>.</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>02/03/2026</strong>: tròn <strong>2 tháng tuổi</strong>.</li>
+              <li>Sinh <strong>02/01/2026</strong> → tính ngày <strong>02/01/2027</strong>: tròn <strong>12 tháng tuổi</strong> (1 tuổi).</li>
+            </ul>
+            <p class="rule-note">
+              <em>Lưu ý ngày cuối tháng:</em> Nếu bé sinh vào ngày 29, 30 hoặc 31 mà tháng tính tuổi có ít ngày hơn (ví dụ tháng 2 chỉ có 28 ngày), bé sẽ tròn tháng đó vào ngày 01 của tháng kế tiếp.
+            </p>
+          </div>
+        </details>
+
+        <details class="card info-card">
+          <summary class="info-summary">
+            <span>Cách dùng Offline trên điện thoại</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <div class="info-body">
+            <p>Trang web lưu dữ liệu ngay trên máy của bạn và không cần kết nối Internet sau lần mở đầu tiên:</p>
+            <ul class="rule-list">
+              <li><strong>iPhone / iPad (Safari):</strong> Chạm biểu tượng <em>Chia sẻ</em> ở thanh dưới → chọn <strong>Thêm vào MH chính</strong>.</li>
+              <li><strong>Android (Chrome):</strong> Chạm biểu tượng <em>⋮</em> góc trên phải → chọn <strong>Cài đặt ứng dụng</strong> hoặc <strong>Thêm vào màn hình chính</strong>.</li>
+              <li><strong>Dùng trực tiếp không cần mạng:</strong> Có thể mở thẳng tệp <code>offline-standalone.html</code> trên điện thoại hoặc máy tính.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      Dữ liệu lưu cục bộ trên thiết bị · Không gửi thông tin ra ngoài
+    </footer>
+  </div>
+
+  <script>
+(function (root, factory) {
+  if (typeof module === 'object' && module.exports) {
+    module.exports = factory();
+  } else {
+    root.AgeCalc = factory();
+  }
+})(typeof globalThis !== 'undefined' ? globalThis : this, function () {
+  'use strict';
+
+  var MS_PER_DAY = 86400000;
+
+  function pad2(num) {
+    return num < 10 ? '0' + num : String(num);
+  }
+
+  function pad4(num) {
+    var s = String(num);
+    while (s.length < 4) s = '0' + s;
+    return s;
+  }
+
+  function isLeapYear(year) {
+    return (year % 4 === 0 && year % 100 !== 0) || year % 400 === 0;
+  }
+
+  function daysInMonth(year, month) {
+    if (month < 1 || month > 12) return 0;
+    if (month === 2) return isLeapYear(year) ? 29 : 28;
+    if (month === 4 || month === 6 || month === 9 || month === 11) return 30;
+    return 31;
+  }
+
+  function isValidDateParts(year, month, day) {
+    if (!Number.isInteger(year) || !Number.isInteger(month) || !Number.isInteger(day)) {
+      return false;
+    }
+    if (year < 1900 || year > 2200) return false;
+    if (month < 1 || month > 12) return false;
+    var maxDay = daysInMonth(year, month);
+    return day >= 1 && day <= maxDay;
+  }
+
+  function toUtcMs(parts) {
+    return Date.UTC(parts.year, parts.month - 1, parts.day);
+  }
+
+  function diffDays(fromParts, toParts) {
+    return Math.round((toUtcMs(toParts) - toUtcMs(fromParts)) / MS_PER_DAY);
+  }
+
+  function getTodayParts(now) {
+    var d = now instanceof Date ? now : new Date();
+    return {
+      year: d.getFullYear(),
+      month: d.getMonth() + 1,
+      day: d.getDate()
+    };
+  }
+
+  function formatDisplayDate(parts) {
+    if (!parts) return '';
+    return pad2(parts.day) + '/' + pad2(parts.month) + '/' + pad4(parts.year);
+  }
+
+  function formatIsoDate(parts) {
+    if (!parts) return '';
+    return pad4(parts.year) + '-' + pad2(parts.month) + '-' + pad2(parts.day);
+  }
+
+  /**
+   * Parses dd/mm/yyyy, dd.mm.yyyy, dd-mm-yyyy, or yyyy-mm-dd.
+   * Returns { year, month, day } or null if incomplete/invalid.
+   */
+  function parseFlexibleDate(input) {
+    if (!input || typeof input !== 'string') return null;
+    var trimmed = input.trim();
+    if (!trimmed) return null;
+
+    var isoMatch = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(trimmed);
+    if (isoMatch) {
+      var iy = Number(isoMatch[1]);
+      var im = Number(isoMatch[2]);
+      var id = Number(isoMatch[3]);
+      return isValidDateParts(iy, im, id) ? { year: iy, month: im, day: id } : null;
+    }
+
+    var vnMatch = /^(\d{1,2})[\/.\-\s](\d{1,2})[\/.\-\s](\d{4})$/.exec(trimmed);
+    if (vnMatch) {
+      var d = Number(vnMatch[1]);
+      var m = Number(vnMatch[2]);
+      var y = Number(vnMatch[3]);
+      return isValidDateParts(y, m, d) ? { year: y, month: m, day: d } : null;
+    }
+
+    return null;
+  }
+
+  /**
+   * Returns the exact first calendar date on which a child born on `birth`
+   * reaches `months` full calendar months under the rule:
+   *   months = (tY - bY) * 12 + (tM - bM) - (tD < bD ? 1 : 0)
+   *
+   * Example:
+   * - birth = 02/01/2026, months = 1 -> 02/02/2026
+   * - birth = 02/01/2026, months = 2 -> 02/03/2026
+   * - birth = 31/01/2026, months = 1 -> 01/03/2026 (since Feb 2026 has 28 days < 31)
+   * - birth = 29/02/2024, months = 12 -> 01/03/2025 (since Feb 2025 has 28 days < 29)
+   */
+  function getMilestoneDate(birth, months) {
+    if (months <= 0) {
+      return { year: birth.year, month: birth.month, day: birth.day };
+    }
+    var totalZeroBasedMonths = (birth.month - 1) + months;
+    var targetYear = birth.year + Math.floor(totalZeroBasedMonths / 12);
+    var targetMonth = (totalZeroBasedMonths % 12) + 1;
+    var maxDay = daysInMonth(targetYear, targetMonth);
+
+    if (birth.day <= maxDay) {
+      return { year: targetYear, month: targetMonth, day: birth.day };
+    }
+
+    // Birth day does not exist in targetMonth (e.g., 31st in Feb/Apr):
+    // On the last day of targetMonth, tD < bD so it is still (months - 1).
+    // On day 1 of the following month, (monthDiff = months + 1) - 1 = months.
+    var nextYear = targetMonth === 12 ? targetYear + 1 : targetYear;
+    var nextMonth = targetMonth === 12 ? 1 : targetMonth + 1;
+    return { year: nextYear, month: nextMonth, day: 1 };
+  }
+
+  /**
+   * Calculates full calendar months of age from `birth` to `target`.
+   * Rule: Only counts a full month when `target` reaches the birth day of the
+   * subsequent month(s) or year(s); incomplete months are not counted.
+   */
+  function calculateChildAge(birth, target) {
+    if (!birth || !isValidDateParts(birth.year, birth.month, birth.day)) {
+      return { valid: false, errorCode: 'INVALID_BIRTH', error: 'Ngày sinh không hợp lệ.' };
+    }
+    if (!target || !isValidDateParts(target.year, target.month, target.day)) {
+      return { valid: false, errorCode: 'INVALID_TARGET', error: 'Ngày tính tuổi không hợp lệ.' };
+    }
+
+    var totalDays = diffDays(birth, target);
+    if (totalDays < 0) {
+      return {
+        valid: false,
+        errorCode: 'BIRTH_AFTER_TARGET',
+        error: 'Ngày sinh không thể sau ngày tính tuổi.'
+      };
+    }
+
+    var months = (target.year - birth.year) * 12 + (target.month - birth.month);
+    if (target.day < birth.day) {
+      months -= 1;
+    }
+    if (months < 0) months = 0;
+
+    var currentMilestoneDate = getMilestoneDate(birth, months);
+    var nextMilestoneDate = getMilestoneDate(birth, months + 1);
+
+    var remainingDays = diffDays(currentMilestoneDate, target);
+    var daysToNextMonth = diffDays(target, nextMilestoneDate);
+    var cycleTotalDays = diffDays(currentMilestoneDate, nextMilestoneDate);
+
+    // Safety guard for rare consecutive rollover edge cases
+    if (remainingDays < 0) remainingDays = 0;
+    if (daysToNextMonth < 0) daysToNextMonth = 0;
+
+    var progressPercent = cycleTotalDays > 0
+      ? Math.min(100, Math.max(0, Math.round((remainingDays / cycleTotalDays) * 100)))
+      : 0;
+
+    var years = Math.floor(months / 12);
+    var monthsAfterYears = months % 12;
+    var totalWeeks = Math.floor(totalDays / 7);
+    var weeksRemainingDays = totalDays % 7;
+
+    return {
+      valid: true,
+      birth: { year: birth.year, month: birth.month, day: birth.day },
+      target: { year: target.year, month: target.month, day: target.day },
+      months: months,
+      years: years,
+      monthsAfterYears: monthsAfterYears,
+      remainingDays: remainingDays,
+      totalDays: totalDays,
+      totalWeeks: totalWeeks,
+      weeksRemainingDays: weeksRemainingDays,
+      currentMilestoneDate: currentMilestoneDate,
+      nextMilestoneDate: nextMilestoneDate,
+      daysToNextMonth: daysToNextMonth,
+      cycleTotalDays: cycleTotalDays,
+      progressPercent: progressPercent,
+      isBirthDay: totalDays === 0,
+      isExactMonthAnniversary: remainingDays === 0 && months > 0
+    };
+  }
+
+  return {
+    isLeapYear: isLeapYear,
+    daysInMonth: daysInMonth,
+    isValidDateParts: isValidDateParts,
+    diffDays: diffDays,
+    getTodayParts: getTodayParts,
+    formatDisplayDate: formatDisplayDate,
+    formatIsoDate: formatIsoDate,
+    parseFlexibleDate: parseFlexibleDate,
+    getMilestoneDate: getMilestoneDate,
+    calculateChildAge: calculateChildAge
+  };
+});
+
+  </script>
+  <script>
+(function () {
+  'use strict';
+
+  var Calc = window.AgeCalc;
+  if (!Calc) return;
+
+  var STORAGE_KEY = 'tinh_thang_tuoi_saved_v1';
+
+  // DOM elements
+  var form = document.getElementById('ageForm');
+  var targetText = document.getElementById('targetDateText');
+  var targetPicker = document.getElementById('targetDatePicker');
+  var targetWrap = document.getElementById('targetDateWrap');
+  var targetError = document.getElementById('targetDateError');
+  var setTodayBtn = document.getElementById('setTodayBtn');
+
+  var birthText = document.getElementById('birthDateText');
+  var birthPicker = document.getElementById('birthDatePicker');
+  var birthWrap = document.getElementById('birthDateWrap');
+  var birthError = document.getElementById('birthDateError');
+  var clearBirthBtn = document.getElementById('clearBirthBtn');
+
+  var resultSection = document.getElementById('resultSection');
+  var resultEmpty = document.getElementById('resultEmpty');
+  var resultError = document.getElementById('resultError');
+  var resultErrorText = document.getElementById('resultErrorText');
+  var resultContent = document.getElementById('resultContent');
+
+  var resultDateRange = document.getElementById('resultDateRange');
+  var heroMonths = document.getElementById('heroMonths');
+  var heroBadges = document.getElementById('heroBadges');
+  var statExact = document.getElementById('statExact');
+  var statTotalDays = document.getElementById('statTotalDays');
+  var statWeeks = document.getElementById('statWeeks');
+  var progressLabel = document.getElementById('progressLabel');
+  var progressCountdown = document.getElementById('progressCountdown');
+  var progressBar = document.getElementById('progressBar');
+  var progressFill = document.getElementById('progressFill');
+  var nextMilestoneNote = document.getElementById('nextMilestoneNote');
+
+  var toggleSaveFormBtn = document.getElementById('toggleSaveFormBtn');
+  var saveInlineForm = document.getElementById('saveInlineForm');
+  var babyNameInput = document.getElementById('babyNameInput');
+  var confirmSaveBtn = document.getElementById('confirmSaveBtn');
+  var cancelSaveBtn = document.getElementById('cancelSaveBtn');
+
+  var savedSection = document.getElementById('savedSection');
+  var savedList = document.getElementById('savedList');
+  var clearSavedBtn = document.getElementById('clearSavedBtn');
+
+  var offlineBadge = document.getElementById('offlineBadge');
+  var offlineBadgeText = document.getElementById('offlineBadgeText');
+  var installBanner = document.getElementById('installBanner');
+  var installBtn = document.getElementById('installBtn');
+
+  var currentValidResult = null;
+  var deferredInstallPrompt = null;
+
+  function formatDigitsToVnDate(rawValue) {
+    // If pasted an ISO date like 2026-01-02, convert cleanly
+    var parsedIso = /^\s*(\d{4})-(\d{1,2})-(\d{1,2})\s*$/.exec(rawValue);
+    if (parsedIso) {
+      var p = Calc.parseFlexibleDate(rawValue);
+      if (p) return Calc.formatDisplayDate(p);
+    }
+
+    // If pasted d/m/yyyy or d.m.yyyy with single-digit day/month
+    var parsedSep = /^\s*(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{4})\s*$/.exec(rawValue);
+    if (parsedSep) {
+      var p2 = Calc.parseFlexibleDate(rawValue);
+      if (p2) return Calc.formatDisplayDate(p2);
+    }
+
+    var digits = rawValue.replace(/\D/g, '').slice(0, 8);
+    if (digits.length <= 2) return digits;
+    if (digits.length <= 4) return digits.slice(0, 2) + '/' + digits.slice(2);
+    return digits.slice(0, 2) + '/' + digits.slice(2, 4) + '/' + digits.slice(4);
+  }
+
+  function setFieldError(wrapEl, errEl, message) {
+    if (message) {
+      wrapEl.classList.add('is-invalid');
+      errEl.textContent = message;
+      errEl.hidden = false;
+    } else {
+      wrapEl.classList.remove('is-invalid');
+      errEl.textContent = '';
+      errEl.hidden = true;
+    }
+  }
+
+  function syncInputField(textEl, pickerEl, parts) {
+    if (parts) {
+      textEl.value = Calc.formatDisplayDate(parts);
+      pickerEl.value = Calc.formatIsoDate(parts);
+    } else {
+      textEl.value = '';
+      pickerEl.value = '';
+    }
+  }
+
+  function updateTodayButtonState() {
+    var today = Calc.getTodayParts();
+    var targetParts = Calc.parseFlexibleDate(targetText.value);
+    var isToday =
+      targetParts &&
+      targetParts.year === today.year &&
+      targetParts.month === today.month &&
+      targetParts.day === today.day;
+    setTodayBtn.classList.toggle('is-active', Boolean(isToday));
+  }
+
+  function updateClearBirthVisibility() {
+    clearBirthBtn.hidden = birthText.value.trim().length === 0;
+  }
+
+  function bindDualDateInput(textEl, pickerEl, wrapEl, errEl, label) {
+    textEl.addEventListener('input', function (e) {
+      var prevVal = textEl.value;
+      var cursorPos = textEl.selectionStart || 0;
+      var digitsBeforeCursor = prevVal.slice(0, cursorPos).replace(/\D/g, '').length;
+
+      var formatted = formatDigitsToVnDate(prevVal);
+      if (formatted !== prevVal) {
+        textEl.value = formatted;
+        // Restore caret position right after the same count of digits
+        var newPos = 0;
+        var seenDigits = 0;
+        while (newPos < formatted.length && seenDigits < digitsBeforeCursor) {
+          if (/\d/.test(formatted[newPos])) seenDigits++;
+          newPos++;
+        }
+        // Skip over trailing slash when typing forward (not deleting)
+        if (e.inputType !== 'deleteContentBackward' && formatted[newPos] === '/') {
+          newPos++;
+        }
+        try {
+          textEl.setSelectionRange(newPos, newPos);
+        } catch (_) {}
+      }
+
+      var parts = Calc.parseFlexibleDate(textEl.value);
+      if (parts) {
+        pickerEl.value = Calc.formatIsoDate(parts);
+        setFieldError(wrapEl, errEl, '');
+      } else {
+        pickerEl.value = '';
+        if (textEl.value.length === 10) {
+          setFieldError(wrapEl, errEl, label + ' không tồn tại trên lịch, vui lòng kiểm tra lại.');
+        } else {
+          setFieldError(wrapEl, errEl, '');
+        }
+      }
+
+      updateTodayButtonState();
+      updateClearBirthVisibility();
+      evaluateAndRender(false);
+    });
+
+    textEl.addEventListener('blur', function () {
+      var val = textEl.value.trim();
+      if (!val) {
+        setFieldError(wrapEl, errEl, '');
+        return;
+      }
+      var parts = Calc.parseFlexibleDate(val);
+      if (parts) {
+        textEl.value = Calc.formatDisplayDate(parts);
+        pickerEl.value = Calc.formatIsoDate(parts);
+        setFieldError(wrapEl, errEl, '');
+      } else {
+        setFieldError(wrapEl, errEl, label + ' chưa đúng định dạng dd/mm/yyyy hoặc không hợp lệ.');
+      }
+      evaluateAndRender(false);
+    });
+
+    pickerEl.addEventListener('change', function () {
+      if (!pickerEl.value) return;
+      var parts = Calc.parseFlexibleDate(pickerEl.value);
+      if (parts) {
+        textEl.value = Calc.formatDisplayDate(parts);
+        setFieldError(wrapEl, errEl, '');
+        updateTodayButtonState();
+        updateClearBirthVisibility();
+        evaluateAndRender(false);
+      }
+    });
+  }
+
+  function showEmptyResult() {
+    currentValidResult = null;
+    resultSection.classList.remove('has-result');
+    resultEmpty.hidden = false;
+    resultError.hidden = true;
+    resultContent.hidden = true;
+    closeSaveForm();
+  }
+
+  function showErrorResult(message) {
+    currentValidResult = null;
+    resultSection.classList.remove('has-result');
+    resultEmpty.hidden = true;
+    resultError.hidden = false;
+    resultContent.hidden = true;
+    resultErrorText.textContent = message;
+    closeSaveForm();
+  }
+
+  function renderValidResult(res) {
+    currentValidResult = res;
+    resultSection.classList.add('has-result');
+    resultEmpty.hidden = true;
+    resultError.hidden = true;
+    resultContent.hidden = false;
+
+    resultDateRange.textContent =
+      Calc.formatDisplayDate(res.birth) + ' → ' + Calc.formatDisplayDate(res.target);
+
+    heroMonths.textContent = String(res.months);
+
+    // Build badges
+    heroBadges.innerHTML = '';
+    if (res.years >= 1) {
+      var yearBadge = document.createElement('span');
+      yearBadge.className = 'badge-pill badge-pill--teal';
+      if (res.monthsAfterYears === 0) {
+        yearBadge.textContent = 'Tròn ' + res.years + ' tuổi';
+      } else {
+        yearBadge.textContent = res.years + ' tuổi ' + res.monthsAfterYears + ' tháng';
+      }
+      heroBadges.appendChild(yearBadge);
+    }
+
+    if (res.isBirthDay) {
+      var bdayBadge = document.createElement('span');
+      bdayBadge.className = 'badge-pill badge-pill--amber';
+      bdayBadge.textContent = 'Chào đón ngày bé chào đời!';
+      heroBadges.appendChild(bdayBadge);
+    } else if (res.isExactMonthAnniversary) {
+      var annivBadge = document.createElement('span');
+      annivBadge.className = 'badge-pill badge-pill--amber';
+      annivBadge.textContent = 'Tròn đúng ' + res.months + ' tháng tuổi!';
+      heroBadges.appendChild(annivBadge);
+    }
+
+    // 3-box stats
+    statExact.textContent = res.months + ' tháng ' + res.remainingDays + ' ngày';
+    statTotalDays.textContent = res.totalDays.toLocaleString('vi-VN') + ' ngày';
+    if (res.weeksRemainingDays > 0) {
+      statWeeks.textContent = res.totalWeeks + ' tuần ' + res.weeksRemainingDays + ' ngày';
+    } else {
+      statWeeks.textContent = res.totalWeeks + ' tuần';
+    }
+
+    // Progress to next full month
+    var nextMonthNum = res.months + 1;
+    progressLabel.textContent = 'Tiến độ tròn ' + nextMonthNum + ' tháng';
+    progressCountdown.textContent = 'Còn ' + res.daysToNextMonth + ' ngày nữa';
+    progressBar.setAttribute('aria-valuenow', String(res.progressPercent));
+    progressFill.style.width = res.progressPercent + '%';
+    nextMilestoneNote.textContent =
+      'Mốc tròn ' + nextMonthNum + ' tháng tuổi: ngày ' + Calc.formatDisplayDate(res.nextMilestoneDate);
+  }
+
+  function evaluateAndRender(strictValidation) {
+    var targetVal = targetText.value.trim();
+    var birthVal = birthText.value.trim();
+
+    var targetParts = Calc.parseFlexibleDate(targetVal);
+    var birthParts = Calc.parseFlexibleDate(birthVal);
+
+    if (strictValidation) {
+      if (!targetParts) {
+        setFieldError(
+          targetWrap,
+          targetError,
+          targetVal ? 'Ngày tính tuổi không hợp lệ (dd/mm/yyyy).' : 'Vui lòng nhập ngày tính tuổi.'
+        );
+      }
+      if (!birthParts) {
+        setFieldError(
+          birthWrap,
+          birthError,
+          birthVal ? 'Ngày sinh không hợp lệ (dd/mm/yyyy).' : 'Vui lòng nhập ngày sinh của bé.'
+        );
+      }
+    }
+
+    // Keep saved list ages updated whenever target date changes
+    renderSavedList(targetParts || Calc.getTodayParts());
+
+    if (!birthVal) {
+      showEmptyResult();
+      return false;
+    }
+
+    if (!targetParts || !birthParts) {
+      if (strictValidation || (birthVal.length === 10 && !birthParts) || (targetVal.length === 10 && !targetParts)) {
+        showErrorResult('Vui lòng nhập đúng ngày hợp lệ theo định dạng dd/mm/yyyy.');
+      } else {
+        showEmptyResult();
+      }
+      return false;
+    }
+
+    var res = Calc.calculateChildAge(birthParts, targetParts);
+    if (!res.valid) {
+      showErrorResult(res.error);
+      return false;
+    }
+
+    renderValidResult(res);
+    return true;
+  }
+
+  // Saved babies (localStorage)
+  function loadSavedBabies() {
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return [];
+      var arr = JSON.parse(raw);
+      return Array.isArray(arr) ? arr : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function persistSavedBabies(list) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    } catch (_) {}
+  }
+
+  function renderSavedList(referenceTargetParts) {
+    var items = loadSavedBabies();
+    if (!items.length) {
+      savedSection.hidden = true;
+      savedList.innerHTML = '';
+      return;
+    }
+
+    savedSection.hidden = false;
+    savedList.innerHTML = '';
+
+    items.forEach(function (item) {
+      var birthParts = Calc.parseFlexibleDate(item.birthIso);
+      if (!birthParts) return;
+
+      var calc = Calc.calculateChildAge(birthParts, referenceTargetParts);
+      var ageText = calc.valid ? calc.months + ' tháng' : 'Chưa sinh';
+
+      var li = document.createElement('li');
+      li.className = 'saved-item';
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'saved-item-btn';
+      btn.addEventListener('click', function () {
+        syncInputField(birthText, birthPicker, birthParts);
+        setFieldError(birthWrap, birthError, '');
+        updateClearBirthVisibility();
+        evaluateAndRender(true);
+        resultSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      var meta = document.createElement('span');
+      meta.className = 'saved-item-meta';
+
+      var nameEl = document.createElement('span');
+      nameEl.className = 'saved-item-name';
+      nameEl.textContent = item.name;
+
+      var dobEl = document.createElement('span');
+      dobEl.className = 'saved-item-dob';
+      dobEl.textContent = 'Sinh ' + Calc.formatDisplayDate(birthParts);
+
+      meta.appendChild(nameEl);
+      meta.appendChild(dobEl);
+
+      var ageBadge = document.createElement('span');
+      ageBadge.className = 'saved-item-age';
+      ageBadge.textContent = ageText;
+
+      btn.appendChild(meta);
+      btn.appendChild(ageBadge);
+
+      var delBtn = document.createElement('button');
+      delBtn.type = 'button';
+      delBtn.className = 'saved-item-del';
+      delBtn.setAttribute('aria-label', 'Xoá ' + item.name);
+      delBtn.textContent = '✕';
+      delBtn.addEventListener('click', function () {
+        var next = loadSavedBabies().filter(function (x) {
+          return x.id !== item.id;
+        });
+        persistSavedBabies(next);
+        renderSavedList(Calc.parseFlexibleDate(targetText.value) || Calc.getTodayParts());
+      });
+
+      li.appendChild(btn);
+      li.appendChild(delBtn);
+      savedList.appendChild(li);
+    });
+  }
+
+  function closeSaveForm() {
+    saveInlineForm.hidden = true;
+    toggleSaveFormBtn.hidden = false;
+    babyNameInput.value = '';
+  }
+
+  function saveCurrentBaby() {
+    if (!currentValidResult) return;
+    var birthIso = Calc.formatIsoDate(currentValidResult.birth);
+    var customName = babyNameInput.value.trim();
+    var finalName = customName || 'Bé sinh ' + Calc.formatDisplayDate(currentValidResult.birth);
+
+    var items = loadSavedBabies();
+    // Update existing entry with same birthdate or prepend new
+    var existingIdx = items.findIndex(function (x) {
+      return x.birthIso === birthIso && x.name.toLowerCase() === finalName.toLowerCase();
+    });
+
+    var entry = {
+      id: String(Date.now()) + '-' + Math.random().toString(36).slice(2, 6),
+      name: finalName,
+      birthIso: birthIso
+    };
+
+    if (existingIdx >= 0) {
+      items.splice(existingIdx, 1);
+    }
+    items.unshift(entry);
+    if (items.length > 20) items = items.slice(0, 20);
+
+    persistSavedBabies(items);
+    closeSaveForm();
+    renderSavedList(Calc.parseFlexibleDate(targetText.value) || Calc.getTodayParts());
+  }
+
+  // Offline status & Service Worker
+  function updateNetworkStatus() {
+    var online = navigator.onLine !== false;
+    offlineBadge.classList.toggle('is-offline', !online);
+    if (!online) {
+      offlineBadgeText.textContent = 'Đang dùng Offline';
+    } else {
+      offlineBadgeText.textContent = 'Sẵn sàng Offline';
+    }
+  }
+
+  function registerOfflineSupport() {
+    updateNetworkStatus();
+    window.addEventListener('online', updateNetworkStatus);
+    window.addEventListener('offline', updateNetworkStatus);
+
+    var canUseSW =
+      'serviceWorker' in navigator &&
+      (window.location.protocol === 'https:' ||
+        window.location.hostname === 'localhost' ||
+        window.location.hostname === '127.0.0.1');
+
+    if (canUseSW) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('./sw.js').catch(function () {});
+      });
+    }
+
+    window.addEventListener('beforeinstallprompt', function (event) {
+      event.preventDefault();
+      deferredInstallPrompt = event;
+      installBanner.hidden = false;
+    });
+
+    window.addEventListener('appinstalled', function () {
+      deferredInstallPrompt = null;
+      installBanner.hidden = true;
+    });
+
+    installBtn.addEventListener('click', function () {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      deferredInstallPrompt.userChoice.finally(function () {
+        deferredInstallPrompt = null;
+        installBanner.hidden = true;
+      });
+    });
+  }
+
+  // Event wiring
+  bindDualDateInput(targetText, targetPicker, targetWrap, targetError, 'Ngày tính tuổi');
+  bindDualDateInput(birthText, birthPicker, birthWrap, birthError, 'Ngày sinh');
+
+  setTodayBtn.addEventListener('click', function () {
+    syncInputField(targetText, targetPicker, Calc.getTodayParts());
+    setFieldError(targetWrap, targetError, '');
+    updateTodayButtonState();
+    evaluateAndRender(false);
+  });
+
+  clearBirthBtn.addEventListener('click', function () {
+    syncInputField(birthText, birthPicker, null);
+    setFieldError(birthWrap, birthError, '');
+    updateClearBirthVisibility();
+    showEmptyResult();
+    birthText.focus();
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var ok = evaluateAndRender(true);
+    if (document.activeElement && typeof document.activeElement.blur === 'function') {
+      document.activeElement.blur();
+    }
+    if (ok) {
+      resultSection.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  });
+
+  // Quick example buttons
+  document.querySelectorAll('.example-chip').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var b = Calc.parseFlexibleDate(btn.getAttribute('data-birth'));
+      var t = Calc.parseFlexibleDate(btn.getAttribute('data-target'));
+      if (t) syncInputField(targetText, targetPicker, t);
+      if (b) syncInputField(birthText, birthPicker, b);
+      setFieldError(targetWrap, targetError, '');
+      setFieldError(birthWrap, birthError, '');
+      updateTodayButtonState();
+      updateClearBirthVisibility();
+      evaluateAndRender(true);
+    });
+  });
+
+  toggleSaveFormBtn.addEventListener('click', function () {
+    toggleSaveFormBtn.hidden = true;
+    saveInlineForm.hidden = false;
+    babyNameInput.focus();
+  });
+
+  cancelSaveBtn.addEventListener('click', closeSaveForm);
+  confirmSaveBtn.addEventListener('click', saveCurrentBaby);
+  babyNameInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      saveCurrentBaby();
+    }
+  });
+
+  clearSavedBtn.addEventListener('click', function () {
+    persistSavedBabies([]);
+    renderSavedList(Calc.parseFlexibleDate(targetText.value) || Calc.getTodayParts());
+  });
+
+  // Init default target date = today
+  syncInputField(targetText, targetPicker, Calc.getTodayParts());
+  updateTodayButtonState();
+  updateClearBirthVisibility();
+  renderSavedList(Calc.getTodayParts());
+  registerOfflineSupport();
+})();
+
+  </script>
+</body>
+</html>
